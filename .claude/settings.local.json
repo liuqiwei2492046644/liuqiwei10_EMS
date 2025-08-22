@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ping:*)",
+      "Bash(nc:*)"
+    ],
+    "deny": []
+  }
+}
